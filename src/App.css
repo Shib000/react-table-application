@@ -1,0 +1,67 @@
+.app-container {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.app-header h1 {
+  margin: 0;
+  color: #495057;
+  font-size: 1.75rem;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.selected-count {
+  font-weight: 600;
+  color: #495057;
+  font-size: 1rem;
+}
+
+.artworks-table {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.overlay-content {
+  min-width: 300px;
+  padding: 0.5rem;
+}
+
+.overlay-content h3 {
+  margin: 0 0 1rem 0;
+  color: #495057;
+  font-size: 1.25rem;
+}
+
+.overlay-content p {
+  margin: 0 0 1rem 0;
+  color: #6c757d;
+}
+
+.select-count-input {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.overlay-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+.apply-button {
+  margin-right: 0.5rem;
+}
